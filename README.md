@@ -103,7 +103,6 @@ Session recordings are renderings of real actions taken by visitors as they brow
 - [Microsoft Clarity](https://clarity.microsoft.com) - Free heatmaps and session recordings.
 - [PostHog](https://posthog.com) - Open source session replay integrated with product analytics.
 - [Screeb](https://screeb.app) - Session replay with mobile support and product analytics integration.
-- [Smartlook](https://smartlook.com) - Qualitative analytics with session recordings and heatmaps.
 
 ## Analytics
 
@@ -160,10 +159,10 @@ Control feature rollouts and run rigorous experiments to validate product decisi
 
 - [Flagsmith](https://flagsmith.com) - Open source feature flags and remote config.
 - [GrowthBook](https://growthbook.io) - Open source feature flags and A/B testing platform.
+- [Harness Feature Management & Experimentation](https://www.harness.io/products/feature-management-experimentation) - Feature flags with built-in impact measurement, formerly Split.
 - [LaunchDarkly](https://launchdarkly.com) - Feature management and experimentation platform.
 - [Optimizely](https://optimizely.com) - A/B testing and feature experimentation at enterprise scale.
 - [PostHog](https://posthog.com) - Open source feature flags and A/B testing integrated with analytics.
-- [Split.io](https://split.io) - Feature flags with built-in impact measurement.
 - [VWO](https://vwo.com) - A/B testing and conversion optimization platform.
 
 ## Product tours & onboarding
@@ -208,7 +207,7 @@ Conduct, record, and analyze user interviews at scale.
 Centralize, organize, and make discoverable all research artifacts — transcripts, videos, highlights, and insights — across studies and teams.
 
 - [Condens](https://condens.io) - Lightweight research repository for centralizing and tagging research data.
-- [Dovetail](https://dovetailapp.com) - Research repository with AI-powered tagging, theming, and insight synthesis.
+- [Dovetail](https://dovetail.com) - Research repository with AI-powered tagging, theming, and insight synthesis.
 - [Marvin](https://heymarvin.com) - AI research assistant for tagging, analysis, and insight generation across studies.
 
 ## User recruitment
@@ -252,7 +251,6 @@ Find and recruit the right participants for your research.
 
 - [Awkward Silences](https://www.userinterviews.com/podcast) - User Interviews' podcast on the practice and craft of UX research.
 - [Dollars to Donuts](https://portigal.com/podcast) - Steve Portigal interviews research practitioners.
-- [Mixed Methods](https://www.mixed-methods.org/episodes) - A podcast for UX researchers.
 - [The Product Experience](https://www.mindtheproduct.com/the-product-experience) - Mind the Product's podcast on building better products with real user insight.
 - [Rosenfeld Review Podcast](https://rosenverse.rosenfeldmedia.com/podcasts) - Interviews with UX practitioners and design thinkers.
 - [This is HCD](https://www.thisishcd.com) - Human-centered design conversations with practitioners worldwide.
@@ -276,7 +274,7 @@ Essential reading for product managers and UX researchers.
 
 > Bookmarked for later. Later is a lie.
 
-- [Dovetail Blog](https://dovetailapp.com/blog) - Research methods, team management, and UX practice at scale.
+- [Dovetail Blog](https://dovetail.com/blog) - Research methods, team management, and UX practice at scale.
 - [Nielsen Norman Group Articles](https://nngroup.com/articles) - Evidence-based UX research and design guidance.
 - [Product Talk](https://www.producttalk.org/blog) - Teresa Torres on continuous discovery and product strategy.
 - [UX Collective](https://uxdesign.cc) - Medium publication covering UX research, design, and product.
