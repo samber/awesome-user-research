@@ -185,6 +185,7 @@ Validate designs and flows with real users before shipping.
 - [Dscout](https://dscout.com) - Diary studies and in-context mobile research platform for longitudinal qualitative insights.
 - [Maze](https://maze.co) - Rapid product research platform for usability testing.
 - [Sprig](https://sprig.com) - In-product concept and prototype testing tied to real user segments.
+- [TestFi](https://www.testfi.app) - Unmoderated tests where real people use your app on their own devices and narrate a screen recording, with an AI-built UX report and pay-per-tester pricing.
 - [UserTesting](https://usertesting.com) - On-demand human insight platform.
 
 ## User interview
