@@ -184,6 +184,7 @@ Validate designs and flows with real users before shipping.
 
 - [Dscout](https://dscout.com) - Diary studies and in-context mobile research platform for longitudinal qualitative insights.
 - [Maze](https://maze.co) - Rapid product research platform for usability testing.
+- [Pairpoll](https://pairpoll.com) - Open source preference testing for images and videos: people compare two at a time until a ranking emerges.
 - [Sprig](https://sprig.com) - In-product concept and prototype testing tied to real user segments.
 - [UserTesting](https://usertesting.com) - On-demand human insight platform.
 
