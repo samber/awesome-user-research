@@ -88,6 +88,7 @@ Build an understanding of customers, then using that knowledge to prioritize fea
 - [Canny](https://canny.io) - Capture, organize, and analyze product feedback.
 - [Harvestr](https://harvestr.io) - Customer feedback and product management software.
 - [Productboard](https://www.productboard.com) - Product management software centered on customer insights.
+- [RedCopilot](https://redcopilot.certifiedkarma.com/) - AI chat over recent Reddit data to learn what people in a niche discuss and complain about, with links to the source threads.
 
 ## Session recording
 
