@@ -183,6 +183,7 @@ Guide users through your product, drive adoption, and collect in-context feedbac
 Validate designs and flows with real users before shipping.
 
 - [Dscout](https://dscout.com) - Diary studies and in-context mobile research platform for longitudinal qualitative insights.
+- [Fiuto](https://fiuto.ai) - Unmoderated usability tests and surveys, with AI respondents to check a study before real people take it.
 - [Maze](https://maze.co) - Rapid product research platform for usability testing.
 - [Sprig](https://sprig.com) - In-product concept and prototype testing tied to real user segments.
 - [UserTesting](https://usertesting.com) - On-demand human insight platform.
